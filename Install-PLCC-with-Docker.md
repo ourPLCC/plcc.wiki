@@ -4,7 +4,7 @@
     ```
     mkdir mywork
     cd mywork
-    docker -it --rm -v "${PWD}:/home/me" ourplcc/plcc
+    docker run -it --rm -v "${PWD}:/home/me" ourplcc/plcc
     ```
 
 This last command is how you start the PLCC environment. This one command downloads, installs, and runs a PLCC Docker container. The first time you run the command will be slower than subsequent runs.
