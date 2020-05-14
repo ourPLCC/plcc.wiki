@@ -3,7 +3,7 @@ If installed PLCC for use with Docker, open a terminal/PowerShell, position it i
 ```
 mkdir mywork
 cd mywork
-docker run -it --rm -v ${PWD}:/home/me ourplcc/plcc
+docker run -it --rm -v ${PWD}:/home/my/work ourplcc/plcc
 ```
 
 When you wnat to end the session, type exit.
