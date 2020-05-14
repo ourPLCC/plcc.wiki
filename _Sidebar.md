@@ -1,5 +1,5 @@
-- [Home](home)
-- [Install PLCC](Install-PLCC)
-- [Install PLCC with Docker](Install-PLCC-with-Docker)
-- [Install PLCC Natively](Install-PLCC-Natively)
-- [Using PLCC](Using-PLCC)
+[Home](home)<br>
+[Install PLCC](Install-PLCC)<br>
+[Install PLCC with Docker](Install-PLCC-with-Docker)<br>
+[Install PLCC Natively](Install-PLCC-Natively)<br>
+[Using PLCC](Using-PLCC)
