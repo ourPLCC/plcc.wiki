@@ -1,5 +1,3 @@
-# Contributing Guide
-
 First, because this project is licensed under GPLv3, all contributions must be licensed under the same license.
 By contributing to this project, you agree to the [Developer Certificate of Origin](https://developercertificate.org/); essentially certifying that the work you are submitting may be licensed under this project's license: GPLv3.
 
