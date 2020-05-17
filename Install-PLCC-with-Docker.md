@@ -1,3 +1,5 @@
+Use these instructions to install PLCC with Docker and for use through Docker.
+
 1. [Install and run Docker](https://www.docker.com/).
 2. Start a [PowerShell](https://docs.microsoft.com/en-us/powershell/?view=powershell-7) or an Linux-based terminal.
 3. Run a PLCC Docker container in the directory where your PLCC files are located.
