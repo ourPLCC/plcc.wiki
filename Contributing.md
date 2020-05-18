@@ -6,7 +6,7 @@ By contributing to this project, you agree to the [Developer Certificate of Orig
 - Never commit to master.
 - Only commit work to personal feature branches.
 - Always cut feature branches from the most recent version of master.
-- Contribute changes by publishing your feature branch and issueing a
+- Contribute changes by publishing your feature branch and issuing a
   pull-request to master in the original repository.
 
 There are several ways to contribute. Below I describe two common ways.  The
@@ -18,7 +18,7 @@ explain why.
 
 ## Contributing with a fork
 
-This proceedure does not require any special privileges to contribute changes.
+This procedure does not require any special privileges to contribute changes.
 
 In the example below, I'll be fixing a typo in the README.md of this project.
 Below are values that are unique to this example. You could replace them with
@@ -72,12 +72,12 @@ git checkout master
 
 ## Contributing with write privileges
 
-If you have write privileges, you can contribute using the fork proceedure
-described above, or modify the fork proceedure as follows:
+If you have write privileges, you can contribute using the fork procedure
+described above, or modify the fork procedure as follows:
 
 - Don't fork.
 - Don't create an upstream remote.
-- Update your local master by pulling from origin's master:
+- Update your local master as in steps 5 and 6 above, but by pulling from origin's master (instead of upstream's master):
     ```
     git checkout master
     git pull origin master
@@ -97,12 +97,13 @@ update your pull-request. This section describes how you do that.
 Let's assume that your pull-request is associated with the feature branch
 `sj-fix-typo-in-readme`. Let's also assume that you are working in a fork,
 and you have a remote named `upstream` that refers to the original project.
-If you followed the "Contributing with a fork" proceedure above, then you
-should be ready to follow these instructions. If you followed the "
+If you followed the "Contributing with a fork" procedure above, then you
+should be ready to follow these instructions.
 
 ```bash
 git checkout master
 git pull upstream master
+git push origin master
 git checkout sj-fix-typo-in-readme
 git merge master
 ```
@@ -114,7 +115,7 @@ the process and will expect you to resolve the conflicts. Checkout GitHub's
 documentation on [Resolving a merge conflict using the command
 line](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/resolving-a-merge-conflict-using-the-command-line).
 
-Even if Git does not detect a conflict and finished rebasing "successfully",
+Even if Git does not detect a conflict and finished merging "successfully",
 there may be a logical conflict. The only way to detect logical conflicts is
 through testing (e.g., manual inspection, running automated tests, manual
 testing, etc.). Perform suitable tests and make and commit any necessary fixes.
