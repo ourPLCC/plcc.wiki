@@ -1,3 +1,4 @@
+Whether you are running inside of Docker, a terminal running a Bash shell, a PowerShell, or a Windows command prompt, the commands should be the same.
 
 Here's a summary of the PLCC commands:
 
