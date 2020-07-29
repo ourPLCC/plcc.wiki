@@ -1,16 +1,4 @@
-If installed PLCC for use with Docker, open a terminal/PowerShell, position it in the directory with your work, and start the PLCC session.
 
-```
-mkdir mywork
-cd mywork
-docker run -it --rm -v ${PWD}:/home/my/work ourplcc/plcc
-```
-
-When you wnat to end the session, type exit.
-
-```
-exit
-```
 
 If you installed PLCC for native use, open a terminal/PowerShell, and position it in the directory with your work.
 
