@@ -1,4 +1,4 @@
-## What version of PLCC am I running?
+## Where is my PLCC's version number?
 
 You can determine what version of PLCC you have by running
 
@@ -9,9 +9,15 @@ plcc --version
 
 Or you can view the contents of the VERSION text file located in the directory where PLCC lives on your system.
 
-## How to interpret PLCC version numbers
- 
+## What does PLCC's version numbers mean?
+
 PLCC uses [Semantic Versioning](https://semver.org/). Each release has a version number containing three numeric components: MAJOR.MINOR.PATCH. These components encode important information about the types of changes that have been made since the last release. This helps you decide if and when to upgrade to newer versions and how much time you should spend reading the CHANGELOG.
+
+## What's with the `-dev.0`?
+
+In between official releases are development releases. The version number for a development release is suffixed with `-dev.0`. For example, `2.3.4-dev.0`. If you are using a development copy and you are not a developer, consider installing an official release instead.
+
+## Should I upgrade?
 
 Here is a quick guide on how to evaluate each release based on its version number.
 

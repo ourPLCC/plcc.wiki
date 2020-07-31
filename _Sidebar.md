@@ -3,7 +3,7 @@
 User Guide
 - [Install](Install)
 - [Use](Use)
-- [Versions](Versions)
+- [Version numbers](Version-numbers)
 
 Developer Guide
 - [Contribute](Contribute)
