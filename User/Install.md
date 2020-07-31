@@ -18,7 +18,7 @@ Use the instructions below to manually install PLCC and its dependencies on your
 - Download and install [Git](https://git-scm.com/).
 - Confirm your installation by opening a new terminal (git-bash on Windows) and entering `git --version` and checking that it reports the correct version number.
 
-## 3. Clone ourPLCC/plcc
+## 4. Clone ourPLCC/plcc
 
 - Open a terminal (git-bash on Windows).
 - Change directories to the location where you want to install plcc. For example, maybe your home directory.
@@ -32,7 +32,7 @@ Use the instructions below to manually install PLCC and its dependencies on your
     pwd
     ```
 
-## 3. Configure environment variables
+## 5. Configure environment variables
 
 - Create a new environment variable named LIBPLCC and set its value to the path printed by `pwd` in the last step.
   On Windows, you will need to replace `/` with `\` in the path printed by `pwd`.
