@@ -1,4 +1,17 @@
-We follow [SemVer](https://semver.org/). There are many great guides on the subject, so here is a quick summary. Each release has a version number containing three numeric components: MAJOR.MINOR.PATCH. These components encode important information about the types of changes that have been made since the last release. This helps you decide if and when to upgrade to newer versions and how much time you should spend reading the CHANGELOG.
+## What version of PLCC am I running?
+
+You can determine what version of PLCC you have by running
+
+
+```bash
+plcc --version
+```
+
+Or you can view the contents of the VERSION text file located in the directory where PLCC lives on your system.
+
+## How to interpret PLCC version numbers
+ 
+PLCC uses [Semantic Versioning](https://semver.org/). Each release has a version number containing three numeric components: MAJOR.MINOR.PATCH. These components encode important information about the types of changes that have been made since the last release. This helps you decide if and when to upgrade to newer versions and how much time you should spend reading the CHANGELOG.
 
 Here is a quick guide on how to evaluate each release based on its version number.
 
