@@ -1,6 +1,7 @@
-Use the instructions below to manually install PLCC and its dependencies on your local machine.
+There are two ways to install and use PLCC.
 
-Alternatively, you could install [Docker](https://www.docker.com/) and then use [PLCC-in-Docker](https://github.com/ourPLCC/plcc-in-docker).
+- Manually install PLCC into your local machine and use it natively. See instructions below.
+- Install [Docker](https://www.docker.com/) and then use PLCC through Docker. See [PLCC-in-Docker](https://github.com/ourPLCC/plcc-in-docker) for more information.
 
 ## 1. Install Java JDK 5+
 
