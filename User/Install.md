@@ -34,7 +34,7 @@ Use the instructions below to manually install PLCC and its dependencies on your
 
 ## 5. Configure environment variables
 
-- Create a new environment variable named LIBPLCC and set its value to the path printed by `pwd` in the last step.
+- `LIBPLCC` -- Create a new environment variable named LIBPLCC and set its value to the path printed by `pwd` in the last step.
   On Windows, you will need to replace `/` with `\` in the path printed by `pwd`.
-- Add `$LIBPLCC/Bash` (on Linux) or `%LIBPLACC%\Batch` (on Windows) to the front of your PATH environment variable.
+- `PATH` -- Add `$LIBPLCC/Bash` (on Linux) or `%LIBPLACC%\Batch` (on Windows) to the front of your PATH environment variable.
 - Confirm your installation by opening a new terminal and entering `plccmk`. It should report something OTHER than "command not found".
