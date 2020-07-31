@@ -2,10 +2,8 @@
 
 There are two options for installing and using PLCC.
 
-1. Install and use PLCC natively.
-2. Install and use PLCC through Docker.
-
-The instractions for installing natively are given below. For information on how to use PLCC through Docker, see [PLCC-in-Docker](https://github.com/ourPLCC/plcc-in-docker).
+1. Install and use PLCC natively. See below.
+2. Install and use PLCC through Docker. See [PLCC-in-Docker](https://github.com/ourPLCC/plcc-in-docker).
 
 ## Installing PLCC natively
 
