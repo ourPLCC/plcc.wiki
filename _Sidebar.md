@@ -1,4 +1,4 @@
-[**PLCC-Wiki**](PLCC-Wiki)
+[**Home**](Home)
 
 User Guide
 - [Install](Install)
