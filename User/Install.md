@@ -16,11 +16,12 @@ There are two options for installing and using PLCC.
 2. Install Python 3+
     - Download and install [Python 3+](https://www.python.org/). 
     - Add the full path to the directory containing the python command to the front of your PATH environment variable.
-    - Confirm your installation by opening a new terminal and entering `python --version` and checking that it reports the correct version number.
+    - Confirm your installation by opening a new terminal and entering `python --version` (Windows) or `python3 --version` (*NIX) and checking that it reports the correct version number.
 
 3. Install git
     - Download and install [Git](https://git-scm.com/).
     - Confirm your installation by opening a new terminal (git-bash on Windows) and entering `git --version` and checking that it reports the correct version number.
+     On MacOS, you get Git if you install Xcode and its command line additions.
 
 4. Clone ourPLCC/plcc
     - Open a terminal (git-bash on Windows).
