@@ -85,8 +85,10 @@ described above, or modify the fork procedure as follows:
 
 ## Use conventional commit messages
 
+- Nice cheat-sheet <https://cheatography.com/albelop/cheat-sheets/conventional-commits/#:~:text=1.,to%20your%20application%20or%20library.>
 - Short overview <https://seesparkbox.com/foundry/semantic_commit_messages>
 - Full specification <https://www.conventionalcommits.org/en/v1.0.0/>
+
 
 ## Updating a pull-request using a fork
 
