@@ -1,5 +1,3 @@
-# Contribute Without a Fork
-
 You must have write permissions on this repository to use this workflow.
 
 ## Clone this project
