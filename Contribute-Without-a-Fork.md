@@ -15,9 +15,9 @@ You only need to clone the repository once. Or if you ever delete your local clo
 In the commands below, replace `feature` with a short descriptive name for your branch.
 
 ```bash {.line-numbers}
-git checkout master
+git switch master
 git pull origin master
-git checkout -b feature
+git switch -c feature
 vim ... ; mv ... ; mkdir ... ; rm ...
 git add .
 git commit -m "short descriptive message"
@@ -36,9 +36,9 @@ git push -u origin feature
 If you are asked to update a feature branch with new changes in master.
 
 ```bash {.line-numbers}
-git checkout main
+git switch main
 git pull origin main
-git checkout feature
+git switch feature
 git merge main
 vim ... ; mv ... ; mkdir ... ; rm ...
 git add .
@@ -55,7 +55,7 @@ git push origin feature
 After your pull-request is merged, you can clean up your local clone as follows.
 
 ```bash {.line-numbers}
-git checkout master
+git switch master
 git pull origin master
 git branch -d feature
 git push origin --delete feature
