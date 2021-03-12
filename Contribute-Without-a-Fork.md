@@ -25,7 +25,7 @@ git push -u origin feature
 ... # Navigate to URL printed to create a merge-request.
 ```
 
-- 1-3: Create a new branch based on the most recent copy of `main`.
+- 1-3: Create a new branch based on the most recent copy of `master`.
 - 4: Use your favorite tools to make and test changes.
 - 5-6: Stage and commit your changes. Use conventional commit messages.
 - 7-8: Publish your branch and create a pull-request.
@@ -36,10 +36,10 @@ git push -u origin feature
 If you are asked to update a feature branch with new changes in master.
 
 ```bash {.line-numbers}
-git switch main
-git pull origin main
+git switch master
+git pull origin master
 git switch feature
-git merge main
+git merge master
 vim ... ; mv ... ; mkdir ... ; rm ...
 git add .
 git merge --continue
