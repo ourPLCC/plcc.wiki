@@ -1,45 +1,27 @@
-# PLCC Dependencies
+# Dependencies
 
-## Core
-
-* Java
-* Python
-
-## Scripts
-
-In addition to the core, one of the following shells are required to use PLCC's scripts.
+## Dependencies for Native PLCC Installation
 
 * Bash
+    * Bash ***or*** Command Prompt are needed to run PLCC's scripts.
+    * Supported Versions: TBD
 * Command Prompt
+    * Bash ***or*** Command Prompt are needed to run PLCC's scripts.
+    * Supported Versions: TBD
+* Java
+    * Supported Versions: TBD
+* Python
+    * PLCC supports the most recent release of each minor version that was released in the last 3 years.
+    * Supported Versions (updated Sept 1, 2021):
+        * 3.9.6
+        * 3.8.11
 
-# plcc-in-docker Dependencies
-
-plcc-in-docker has a single dependency to download, install, and run.
+## Dependencies for PLCC-in-Docker
 
 * Docker
+    * Supported versions: most recent version
 
-plcc-in-docker ***provides*** all of the other PLCC dependencies.
+## Dependencies for Development
 
-# Supported Versions of Dependencies
-
-## Python
-
-PLCC supports the most recent release of each minor version that was released in the last 3 years.
-
-Currently (September 1, 2021) the versions of Python supported by PLCC are:
-
-* 3.9.6 - Because 3.9.x was first released in October 2020.
-* 3.8.11 - Because 3.8.x was first released in October 2019.
-
-## Java
-
-(TBD)
-
-## Bash
-
-(TBD)
-
-## Command Prompt
-
-(TBD)
-
+* Bats
+    * Supported versions: most recent version
