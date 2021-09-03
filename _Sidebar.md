@@ -2,8 +2,9 @@
 
 User Guide
 - [Dependencies](Dependencies)
-- [Install](Install)
-- [Use](Use)
+- [Install PLCC](Install)
+- [Use PLCC](Use)
+- [plcc-in-docker](plcc-in-docker)
 - [Version numbers](Version-numbers)
 
 Developer Guide
