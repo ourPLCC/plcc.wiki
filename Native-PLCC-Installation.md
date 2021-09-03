@@ -1,11 +1,5 @@
-# Installation options
+# Native PLCC Installation
 
-There are two options for installing and using PLCC.
-
-1. Install and use PLCC natively. Presented below.
-2. Install and use PLCC through Docker. See [plcc-in-docker](plcc-in-docker).
-
-# Install PLCC natively
 > Version 2.0.0 or above
 
 1. You need Command Prompt (on Windows) or a Bash shell to run PLCC's scripts.
