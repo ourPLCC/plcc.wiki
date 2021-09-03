@@ -1,6 +1,7 @@
 [**Home**](Home)
 
 User Guide
+- [Dependencies](Dependencies)
 - [Install](Install)
 - [Use](Use)
 - [Version numbers](Version-numbers)
