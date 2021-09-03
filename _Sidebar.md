@@ -3,8 +3,8 @@
 User Guide
 - [Getting Started](Getting-Started)
 - [Install PLCC](Install)
-- [Use PLCC](Use)
 - [plcc-in-docker](plcc-in-docker)
+- [Use PLCC](Use)
 - [Dependencies](Dependencies)
 - [Version numbers](Version-numbers)
 
