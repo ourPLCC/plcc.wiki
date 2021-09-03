@@ -6,7 +6,7 @@ There are two options for using PLCC. Each has its advantages and disadvantages.
     * Disadvantages
         * Must properly install and configure dependencies and PLCC.
         * Dependencies are shared with other software on your system, which could lead to maintenance challenges in the future.
-* [plcc-in-docker (Docker Container)](plcc-in-docker)
+* [PLCC-in-Docker (Docker Container)](PLCC-in-Docker)
     * Advantages
         * Docker is the only dependency you need to install.
         * PLCC container, preinstalled with dependencies, is downloaded, installed, and ran in a single command.
