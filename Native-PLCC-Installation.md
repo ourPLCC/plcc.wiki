@@ -11,8 +11,14 @@ See [Dependencies](Dependencies) for supported versions of Java, Python, and she
 3. Install Python 3.8 or higher
   * Ensure `python` is in your PATH and available in your shell. If not, add the folder containing python to your PATH.
   * Ensure `python --version` reports the version of Python you installed. If not, you may need to adjust your PATH.
-4. Download a zip of the desired version of PLCC from the [PLCC Releases page](https://github.com/ourPLCC/plcc/releases).
-5. Extract the zip to a location where you want the home of PLCC to be located.
-6. Identify the PLCC's `src` directory within the directory (or subdirectories) created when you extracted the zip.
-7. Define a new environment variable named LIBPLCC whose value is the full path to PLCC's src directory.
-8. Add the full path to PLCC's src directory to beginning of the PATH environment variable.
+4. Download a copy of PLCC. You can do this in two different ways.
+  1. Use git to clone https://github.com/ourPLCC/plcc into its new home, and checkout the tag for the version you want to use.
+     ```bash
+     git clone https://github.com/ourPLCC/plcc.git
+     cd plcc
+     git checkout v3.1.0
+     ```
+  2. Download a zip of the desired version of PLCC from the [PLCC Releases page](https://github.com/ourPLCC/plcc/releases), and extract it into its new home on your computer.
+5. Identify the PLCC's `src` directory within the directory (or subdirectories) created when you extracted the zip.
+6. Define a new environment variable named LIBPLCC whose value is the full path to PLCC's src directory.
+7. Add the full path to PLCC's src directory to beginning of the PATH environment variable.
