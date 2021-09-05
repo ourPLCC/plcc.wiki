@@ -41,3 +41,5 @@ If you downloaded and extracted a zip when you installed PLCC, download a zip fo
 
 1. Replace the old version with the new one by deleting the existing folder and then extracting the new zip into the same location
 2. Or, extract the new version into a different directory and then update environment variable's accordingly (PATH and PLCCLIB).
+
+Read the CHANGELOG to see if there is anything else you need to do to upgrade to the new version.
