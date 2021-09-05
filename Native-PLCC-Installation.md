@@ -22,3 +22,22 @@ See [Dependencies](Dependencies) for supported versions of Java, Python, and she
 5. Identify the PLCC's `src` directory within the directory (or subdirectories) created when you extracted the zip.
 6. Define a new environment variable named LIBPLCC whose value is the full path to PLCC's src directory.
 7. Add the full path to PLCC's src directory to beginning of the PATH environment variable.
+
+# Upgrading
+
+## Via Git
+
+If you used git to download and install PLCC, checkout the tag for the new version you want to use. For example, in the root of the PLCC directory...
+
+```bash
+git checkout v4.0.0
+```
+
+Read the CHANGELOG to see if there is anything else you need to do to upgrade to the new version.
+
+## Via Zip
+
+If you downloaded and extracted a zip when you installed PLCC, download a zip for the new version. Then, either...
+
+1. Replace the old version with the new one by deleting the existing folder and then extracting the new zip into the same location
+2. Or, extract the new version into a different directory and then update environment variable's accordingly (PATH and PLCCLIB).
