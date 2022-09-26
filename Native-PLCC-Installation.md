@@ -11,6 +11,7 @@ See [Dependencies](Dependencies) for supported versions of Java, Python, and she
 3. Install Python 3.8 or higher
   * Ensure `python` is in your PATH and available in your shell. If not, add the folder containing python to your PATH.
   * Ensure `python --version` reports the version of Python you installed. If not, you may need to adjust your PATH.
+    * You may need to try `python3` or `py` depending on your operating system.
 4. Download a copy of PLCC. You can do this in two different ways.
   1. Use git to clone https://github.com/ourPLCC/plcc into its new home, and checkout the tag for the version you want to use.
      ```bash
