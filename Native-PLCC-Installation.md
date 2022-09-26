@@ -5,7 +5,7 @@
 See [Dependencies](Dependencies) for supported versions of Java, Python, and shells.
 
 1. You need Command Prompt (on Windows) or a Bash shell to run PLCC's scripts.
-2. Install Java JDK 5 or higher. We recommend [OpenJDK](https://openjdk.java.net/).
+2. Install Java JDK 11 or higher. We recommend [OpenJDK](https://openjdk.java.net/).
   * Ensure `java` and `javac` are in your PATH environment variable and are available from your shell. If not add the folder that contains `java` and `javac` to your PATH environment variable.
   * Ensure `java --version` and `javac --version` report the same version. If not, in the PATH environment variable, move the folder containing `java` and `javac` to the front of your PATH.
 3. Install Python 3.8 or higher
