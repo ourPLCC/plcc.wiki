@@ -54,7 +54,7 @@ vim README.md
 # 10. Stage your changes
 git add .
 
-# 11. Commit your changes (use conventional commit messages; see below)
+# 11. Commit your changes
 git commit -v
 
 # 12. Publish your feature branch
@@ -82,13 +82,6 @@ described above, or modify the fork procedure as follows:
     git checkout master
     git pull origin master
     ```
-
-## Use conventional commit messages
-
-- Nice cheat-sheet <https://cheatography.com/albelop/cheat-sheets/conventional-commits/#:~:text=1.,to%20your%20application%20or%20library.>
-- Short overview <https://seesparkbox.com/foundry/semantic_commit_messages>
-- Full specification <https://www.conventionalcommits.org/en/v1.0.0/>
-
 
 ## Updating a pull-request using a fork
 
