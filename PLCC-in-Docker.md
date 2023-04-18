@@ -4,7 +4,7 @@
 * https://docs.docker.com/desktop/install/mac-install/
 * https://docs.docker.com/desktop/install/linux-install/
 
-## 2. Run Docker Docker if it's not already.
+## 2. Run Docker Docker if it's not already running.
 
 ## 3. Start a shell with your code.
 
@@ -23,6 +23,8 @@ docker run -it --rm -v "$PWD:/code" -w /code  ghcr.io/ourplcc/plcc:latest
 ## 4. Use PLCC inside the container.
 
 Now you are inside a bash shell, positioned in /code, within Alpine linux, with PLCC and its dependencies installed, and the current directory (/code) contains all your code. You can now use all of PLCC's commands.
+
+Feel free to use your favorite editor on your host machine to edit files.
 
 ## 5. `exit` when done.
 
