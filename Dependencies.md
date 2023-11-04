@@ -4,17 +4,16 @@
 
 * Bash
     * Bash ***or*** Command Prompt are needed to run PLCC's scripts.
-    * Supported Versions: TBD
-* Command Prompt
-    * Bash ***or*** Command Prompt are needed to run PLCC's scripts.
-    * Supported Versions: TBD
+    * Supported Versions: 5+
 * Java
-    * Supported Versions: TBD
+    * Supported Versions:
+        * min: 11.0.21
+        * max: latest stable build
 * Python
     * PLCC supports the most recent release of each minor version that was released in the last 3 years.
-    * Supported Versions (updated Sept 1, 2021):
-        * 3.9.6
-        * 3.8.11
+    * Supported Versions:
+        * min: 3.5.10
+        * max: latest stable build
 
 ## Dependencies for PLCC-in-Docker
 
