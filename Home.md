@@ -1,4 +1,3 @@
-# PLCC-Wiki
+# Documentation has moved into repository
 
-This wiki contains documentation for users and developers of PLCC.
-PLCC is a programming language compiler compiler intended for education.
+For documentation see README.md in the root of the repository.
